@@ -1,6 +1,6 @@
-# SubTranslate
+# SubTranslate 实时翻译
 
-Windows 本地实时字幕与翻译工具：本地语音识别 + 本地/在线翻译，字幕浮窗显示。
+SubTranslate 实时翻译 —— Windows 本地实时字幕与翻译工具：本地语音识别 + 本地/在线翻译，字幕浮窗显示。
 
 ## 下载安装
 
@@ -11,7 +11,7 @@ Windows 本地实时字幕与翻译工具：本地语音识别 + 本地/在线�
 
 ## 首次使用
 
-1. 打开 SubTranslate。
+1. 打开 SubTranslate 实时翻译。
 2. 进入「模型与服务」下载所需模型（右上角「推荐搭配」有搭配建议）。
 3. 下载完成后点「应用并重启服务」。
 4. 在「声音与语言」选择识别语言、翻译语言和 English MT（谷歌 / 本地 M2M）。
@@ -30,4 +30,3 @@ Windows 本地实时字幕与翻译工具：本地语音识别 + 本地/在线�
 第三步：点击下载环境<img width="652" height="586" alt="屏幕截图 2026-12-19 190904" src="https://github.com/user-attachments/assets/427cb742-be97-43b9-bad4-1e0ccf57bd75" />
 第四步：点击本地zip安装<img width="662" height="552" alt="屏幕截图 2026-12-19 191026" src="https://github.com/user-attachments/assets/cda7bf77-bf82-49ff-95ec-bd9f507f2c18" />
 第五步寻找1.4gb
-
