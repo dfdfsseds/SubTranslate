@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#141720"/>
+      <stop offset="0.55" stop-color="#181c27"/>
+      <stop offset="1" stop-color="#121827"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#4c8bf5"/>
+      <stop offset="1" stop-color="#2ed39a"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#4c8bf5" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#4c8bf5" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#2ed39a" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#2ed39a" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1200" height="360" rx="24" fill="url(#bg)"/>
+  <circle cx="1060" cy="40" r="230" fill="url(#glow1)"/>
+  <circle cx="115" cy="330" r="180" fill="url(#glow2)"/>
+  <rect x="1.5" y="1.5" width="1197" height="357" rx="23" fill="none" stroke="#2b3242" stroke-width="3"/>
+
+  <rect x="56" y="40" width="6" height="78" rx="3" fill="url(#accent)"/>
+  <text x="78" y="74" fill="#ffffff" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="38" font-weight="700">SubTranslate 实时翻译</text>
+  <text x="78" y="111" fill="#a7b1c4" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="19">Windows 本地实时字幕与翻译工具</text>
+
+  <g font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif">
+    <rect x="56" y="150" width="250" height="126" rx="16" fill="#202532" stroke="#343b4d" stroke-width="1.5"/>
+    <text x="78" y="182" fill="#5b96ff" font-size="14" font-weight="700" letter-spacing="2">01</text>
+    <text x="78" y="216" fill="#ffffff" font-size="22" font-weight="700">系统声音</text>
+    <text x="78" y="245" fill="#98a4b8" font-size="14.5">视频 / 直播 / 会议</text>
+
+    <rect x="335" y="150" width="250" height="126" rx="16" fill="#202532" stroke="#343b4d" stroke-width="1.5"/>
+    <text x="357" y="182" fill="#5b96ff" font-size="14" font-weight="700" letter-spacing="2">02</text>
+    <text x="357" y="216" fill="#ffffff" font-size="22" font-weight="700">本地识别</text>
+    <text x="357" y="245" fill="#98a4b8" font-size="14.5">Whisper · CUDA 加速</text>
+
+    <rect x="615" y="150" width="250" height="126" rx="16" fill="#202532" stroke="#343b4d" stroke-width="1.5"/>
+    <text x="637" y="182" fill="#2ed39a" font-size="14" font-weight="700" letter-spacing="2">03</text>
+    <text x="637" y="216" fill="#ffffff" font-size="22" font-weight="700">翻译</text>
+    <text x="637" y="245" fill="#98a4b8" font-size="14.5">本地模型 / Google</text>
+
+    <rect x="895" y="150" width="250" height="126" rx="16" fill="#202532" stroke="#343b4d" stroke-width="1.5"/>
+    <text x="917" y="182" fill="#2ed39a" font-size="14" font-weight="700" letter-spacing="2">04</text>
+    <text x="917" y="216" fill="#ffffff" font-size="22" font-weight="700">桌面字幕</text>
+    <text x="917" y="245" fill="#98a4b8" font-size="14.5">双语浮窗 · 鼠标穿透</text>
+
+    <path d="M314 213 L326 213 M321 208 L326 213 L321 218" fill="none" stroke="#6f7d96" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M594 213 L606 213 M601 208 L606 213 L601 218" fill="none" stroke="#6f7d96" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M874 213 L886 213 M881 208 L886 213 L881 218" fill="none" stroke="#6f7d96" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <circle cx="66" cy="323" r="5" fill="#2ed39a"/>
+    <text x="80" y="328" fill="#8e9ab0" font-size="15">本地优先 · 英语 / 日语自动检测 · 模型按需下载 · 可离线使用</text>
+  </g>
+</svg>
